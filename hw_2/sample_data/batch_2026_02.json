@@ -1,0 +1,15 @@
+{
+  "batch_id": "batch_2026_02",
+  "products": [
+    {"id": 1, "title": "Essence Mascara Lash Princess", "description": "Volumizing and lengthening mascara.", "category": "beauty", "price": 11.49, "discountPercentage": 10.48, "rating": 2.56, "stock": 99, "brand": "Essence", "sku": "BEA-ESS-ESS-001"},
+    {"id": 2, "title": "Eyeshadow Palette with Mirror", "description": "Versatile range of eyeshadow shades.", "category": "beauty", "price": 19.99, "discountPercentage": 18.19, "rating": 2.86, "stock": 20, "brand": "Glamour Beauty", "sku": "BEA-GLA-EYE-002"},
+    {"id": 3, "title": "Powder Canister", "description": "Finely milled setting powder.", "category": "beauty", "price": 14.99, "discountPercentage": 9.84, "rating": 4.64, "stock": 89, "brand": "Velvet Touch", "sku": "BEA-VEL-POW-003"},
+    {"id": 4, "title": "Red Lipstick", "description": "Classic creamy red lipstick.", "category": "beauty", "price": 12.99, "discountPercentage": 12.16, "rating": 4.36, "stock": 91, "brand": "Chic Cosmetics", "sku": "BEA-CHI-LIP-004"},
+    {"id": 5, "title": "Red Nail Polish", "description": "Glossy quick-drying red nail polish.", "category": "beauty", "price": 8.99, "discountPercentage": 11.44, "rating": 4.32, "stock": 79, "brand": "Nail Couture", "sku": "BEA-NAI-NAI-005"},
+    {"id": 21, "title": "Cucumber", "description": "Fresh green cucumbers.", "category": "groceries", "price": 1.49, "discountPercentage": 0.16, "rating": 4.07, "stock": 84, "sku": "GRO-BRD-CUC-021"},
+    {"id": 22, "title": "Dog Food", "description": "Balanced dry dog food.", "category": "groceries", "price": 10.99, "discountPercentage": 10.27, "rating": 4.55, "stock": 71, "sku": "GRO-BRD-DOG-022"},
+    {"id": 23, "title": "Eggs", "description": "Farm fresh eggs.", "category": "groceries", "price": 2.99, "discountPercentage": 11.05, "rating": 2.53, "stock": 9, "sku": "GRO-BRD-EGG-023"},
+    {"id": 24, "title": "Fish Steak", "description": "Fresh fish fillet steak.", "category": "groceries", "price": 14.99, "discountPercentage": 4.23, "rating": 3.78, "stock": 74, "sku": "GRO-BRD-FIS-024"},
+    {"id": 25, "title": "Green Bell Pepper", "description": "Crisp green bell pepper.", "category": "groceries", "price": 1.29, "discountPercentage": 0.16, "rating": 3.25, "stock": 33, "sku": "GRO-BRD-GRE-025"}
+  ]
+}

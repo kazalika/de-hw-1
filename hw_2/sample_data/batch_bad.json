@@ -1,0 +1,7 @@
+{
+  "batch_id": "batch_bad",
+  "products": [
+    {"id": 901, "title": "Broken Price Item", "description": "Negative price test.", "category": "beauty", "price": -5.00, "discountPercentage": 0.0, "rating": 4.0, "stock": 10, "brand": "Test", "sku": "BAD-001"},
+    {"id": 902, "title": "", "description": "Empty title and negative stock.", "category": "beauty", "price": 10.00, "discountPercentage": 0.0, "rating": 6.5, "stock": -2, "brand": "Test", "sku": "BAD-002"}
+  ]
+}

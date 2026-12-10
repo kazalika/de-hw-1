@@ -1,0 +1,40 @@
+=== DAG TREE ===
+<Task(_PythonDecoratedOperator): extract>
+    <Task(_PythonDecoratedOperator): transform>
+        <Task(_PythonDecoratedOperator): dq_check>
+
+=== DAG RUNS ===
+dag_id              | run_id                   | state   | execution_date            | start_date                       | end_date                        
+====================+==========================+=========+===========================+==================================+=================================
+products_stg_to_ods | run_batch_bad            | failed  | 2026-12-10T13:34:38+00:00 | 2026-12-10T13:34:39.128378+00:00 | 2026-12-10T13:34:42.163227+00:00
+products_stg_to_ods | run_batch_2026_02_repeat | success | 2026-12-10T13:33:57+00:00 | 2026-12-10T13:33:57.825397+00:00 | 2026-12-10T13:34:00.805591+00:00
+products_stg_to_ods | run_batch_2026_02        | success | 2026-12-10T13:33:03+00:00 | 2026-12-10T13:33:04.504761+00:00 | 2026-12-10T13:33:07.535835+00:00
+products_stg_to_ods | run_batch_2026_01        | success | 2026-12-10T13:32:21+00:00 | 2026-12-10T13:32:22.162042+00:00 | 2026-12-10T13:32:25.139748+00:00
+                                                                                                                                                          
+
+=== LOGS: run_batch_2026_01 ===
+/opt/airflow/logs/dag_id=products_stg_to_ods/run_id=run_batch_2026_01/task_id=dq_check/attempt=1.log:[2026-12-10T13:32:24.780+0000] {etl.py:130} INFO - DQ check results after batch_id=batch_2026_01: {'unique_product_id': 0, 'not_null_required': 0, 'valid_ranges': 0}
+/opt/airflow/logs/dag_id=products_stg_to_ods/run_id=run_batch_2026_01/task_id=extract/attempt=1.log:[2026-12-10T13:32:22.608+0000] {etl.py:61} INFO - Extracted 20 products for batch_id=batch_2026_01 (source_mode=sample)
+/opt/airflow/logs/dag_id=products_stg_to_ods/run_id=run_batch_2026_01/task_id=extract/attempt=1.log:[2026-12-10T13:32:22.625+0000] {etl.py:82} INFO - Loaded 20 rows into stg.products_raw for batch_id=batch_2026_01
+/opt/airflow/logs/dag_id=products_stg_to_ods/run_id=run_batch_2026_01/task_id=transform/attempt=1.log:[2026-12-10T13:32:23.693+0000] {etl.py:115} INFO - Transform stg -> ods finished: {'batch_id': 'batch_2026_01', 'stg_rows': 20, 'ods_inserted': 20, 'ods_updated': 0, 'ods_skipped': 0}
+
+=== LOGS: run_batch_2026_02 ===
+/opt/airflow/logs/dag_id=products_stg_to_ods/run_id=run_batch_2026_02/task_id=dq_check/attempt=1.log:[2026-12-10T13:33:06.922+0000] {etl.py:130} INFO - DQ check results after batch_id=batch_2026_02: {'unique_product_id': 0, 'not_null_required': 0, 'valid_ranges': 0}
+/opt/airflow/logs/dag_id=products_stg_to_ods/run_id=run_batch_2026_02/task_id=extract/attempt=1.log:[2026-12-10T13:33:04.909+0000] {etl.py:61} INFO - Extracted 10 products for batch_id=batch_2026_02 (source_mode=sample)
+/opt/airflow/logs/dag_id=products_stg_to_ods/run_id=run_batch_2026_02/task_id=extract/attempt=1.log:[2026-12-10T13:33:04.923+0000] {etl.py:82} INFO - Loaded 10 rows into stg.products_raw for batch_id=batch_2026_02
+/opt/airflow/logs/dag_id=products_stg_to_ods/run_id=run_batch_2026_02/task_id=transform/attempt=1.log:[2026-12-10T13:33:05.497+0000] {etl.py:115} INFO - Transform stg -> ods finished: {'batch_id': 'batch_2026_02', 'stg_rows': 10, 'ods_inserted': 5, 'ods_updated': 2, 'ods_skipped': 3}
+
+=== LOGS: run_batch_2026_02_repeat ===
+/opt/airflow/logs/dag_id=products_stg_to_ods/run_id=run_batch_2026_02_repeat/task_id=dq_check/attempt=1.log:[2026-12-10T13:34:00.448+0000] {etl.py:130} INFO - DQ check results after batch_id=batch_2026_02: {'unique_product_id': 0, 'not_null_required': 0, 'valid_ranges': 0}
+/opt/airflow/logs/dag_id=products_stg_to_ods/run_id=run_batch_2026_02_repeat/task_id=extract/attempt=1.log:[2026-12-10T13:33:58.240+0000] {etl.py:61} INFO - Extracted 10 products for batch_id=batch_2026_02 (source_mode=sample)
+/opt/airflow/logs/dag_id=products_stg_to_ods/run_id=run_batch_2026_02_repeat/task_id=extract/attempt=1.log:[2026-12-10T13:33:58.256+0000] {etl.py:82} INFO - Loaded 10 rows into stg.products_raw for batch_id=batch_2026_02
+/opt/airflow/logs/dag_id=products_stg_to_ods/run_id=run_batch_2026_02_repeat/task_id=transform/attempt=1.log:[2026-12-10T13:33:59.358+0000] {etl.py:115} INFO - Transform stg -> ods finished: {'batch_id': 'batch_2026_02', 'stg_rows': 10, 'ods_inserted': 0, 'ods_updated': 0, 'ods_skipped': 10}
+
+=== LOGS: run_batch_bad ===
+/opt/airflow/logs/dag_id=products_stg_to_ods/run_id=run_batch_bad/task_id=dq_check/attempt=1.log:[2026-12-10T13:34:41.418+0000] {etl.py:130} INFO - DQ check results after batch_id=batch_bad: {'unique_product_id': 0, 'not_null_required': 1, 'valid_ranges': 2}
+/opt/airflow/logs/dag_id=products_stg_to_ods/run_id=run_batch_bad/task_id=dq_check/attempt=1.log:[2026-12-10T13:34:41.419+0000] {taskinstance.py:3336} ERROR - Task failed with exception
+/opt/airflow/logs/dag_id=products_stg_to_ods/run_id=run_batch_bad/task_id=dq_check/attempt=1.log:ValueError: Data quality checks failed for batch_id=batch_bad: {'not_null_required': 1, 'valid_ranges': 2}
+/opt/airflow/logs/dag_id=products_stg_to_ods/run_id=run_batch_bad/task_id=dq_check/attempt=1.log:ValueError: Data quality checks failed for batch_id=batch_bad: {'not_null_required': 1, 'valid_ranges': 2}
+/opt/airflow/logs/dag_id=products_stg_to_ods/run_id=run_batch_bad/task_id=extract/attempt=1.log:[2026-12-10T13:34:39.587+0000] {etl.py:61} INFO - Extracted 2 products for batch_id=batch_bad (source_mode=sample)
+/opt/airflow/logs/dag_id=products_stg_to_ods/run_id=run_batch_bad/task_id=extract/attempt=1.log:[2026-12-10T13:34:39.601+0000] {etl.py:82} INFO - Loaded 2 rows into stg.products_raw for batch_id=batch_bad
+/opt/airflow/logs/dag_id=products_stg_to_ods/run_id=run_batch_bad/task_id=transform/attempt=1.log:[2026-12-10T13:34:40.656+0000] {etl.py:115} INFO - Transform stg -> ods finished: {'batch_id': 'batch_bad', 'stg_rows': 2, 'ods_inserted': 2, 'ods_updated': 0, 'ods_skipped': 0}

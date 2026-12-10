@@ -1,0 +1,25 @@
+{
+  "batch_id": "batch_2026_01",
+  "products": [
+    {"id": 1, "title": "Essence Mascara Lash Princess", "description": "Volumizing and lengthening mascara.", "category": "Beauty ", "price": 9.99, "discountPercentage": 10.48, "rating": 2.56, "stock": 99, "brand": "Essence", "sku": "BEA-ESS-ESS-001"},
+    {"id": 2, "title": "Eyeshadow Palette with Mirror", "description": "Versatile range of eyeshadow shades.", "category": "beauty", "price": 19.99, "discountPercentage": 18.19, "rating": 2.86, "stock": 34, "brand": "Glamour Beauty", "sku": "BEA-GLA-EYE-002"},
+    {"id": 3, "title": "Powder Canister", "description": "Finely milled setting powder.", "category": "beauty", "price": 14.99, "discountPercentage": 9.84, "rating": 4.64, "stock": 89, "brand": "Velvet Touch", "sku": "BEA-VEL-POW-003"},
+    {"id": 4, "title": "Red Lipstick", "description": "Classic creamy red lipstick.", "category": "beauty", "price": 12.99, "discountPercentage": 12.16, "rating": 4.36, "stock": 91, "brand": "Chic Cosmetics", "sku": "BEA-CHI-LIP-004"},
+    {"id": 5, "title": "Red Nail Polish", "description": "Glossy quick-drying red nail polish.", "category": "beauty", "price": 8.99, "discountPercentage": 11.44, "rating": 4.32, "stock": 79, "brand": "Nail Couture", "sku": "BEA-NAI-NAI-005"},
+    {"id": 6, "title": "Calvin Klein CK One", "description": "Classic unisex fragrance.", "category": "Fragrances", "price": 49.99, "discountPercentage": 1.89, "rating": 4.37, "stock": 29, "brand": "Calvin Klein", "sku": "FRA-CAL-CAL-006"},
+    {"id": 7, "title": "Chanel Coco Noir Eau De", "description": "Elegant evening fragrance.", "category": "fragrances", "price": 129.99, "discountPercentage": 16.51, "rating": 4.26, "stock": 58, "brand": "Chanel", "sku": "FRA-CHA-CHA-007"},
+    {"id": 8, "title": "Dior J'adore", "description": "Luxurious floral fragrance.", "category": "fragrances", "price": 89.99, "discountPercentage": 14.72, "rating": 3.80, "stock": 98, "brand": "Dior", "sku": "FRA-DIO-DIO-008"},
+    {"id": 9, "title": "Dolce Shine Eau de", "description": "Fruity floral everyday scent.", "category": "fragrances", "price": 69.99, "discountPercentage": 0.62, "rating": 3.96, "stock": 4, "brand": "Dolce & Gabbana", "sku": "FRA-DOL-DOL-009"},
+    {"id": 10, "title": "Gucci Bloom Eau de", "description": "White floral fragrance.", "category": "fragrances", "price": 79.99, "discountPercentage": 14.39, "rating": 2.74, "stock": 91, "brand": "Gucci", "sku": "FRA-GUC-GUC-010"},
+    {"id": 11, "title": "Annibale Colombo Bed", "description": "Handcrafted wooden bed frame.", "category": "furniture", "price": 1899.99, "discountPercentage": 8.57, "rating": 4.77, "stock": 88, "brand": "Annibale Colombo", "sku": "FUR-ANN-ANN-011"},
+    {"id": 12, "title": "Annibale Colombo Sofa", "description": "Sophisticated seating sofa.", "category": "furniture", "price": 2499.99, "discountPercentage": 14.40, "rating": 3.92, "stock": 60, "brand": "Annibale Colombo", "sku": "FUR-ANN-ANN-012"},
+    {"id": 13, "title": "Bedside Table African Cherry", "description": "Compact wooden bedside table.", "category": "furniture", "price": 299.99, "discountPercentage": 19.09, "rating": 2.87, "stock": 64, "brand": "Furniture Co.", "sku": "FUR-FUR-BED-013"},
+    {"id": 14, "title": "Knoll Saarinen Executive Conference Chair", "description": "Modern ergonomic office chair.", "category": "furniture", "price": 499.99, "discountPercentage": 2.01, "rating": 4.88, "stock": 26, "brand": "Knoll", "sku": "FUR-KNO-KNO-014"},
+    {"id": 15, "title": "Wooden Bathroom Sink With Mirror", "description": "Wooden sink vanity unit with mirror.", "category": "furniture", "price": 799.99, "discountPercentage": 8.80, "rating": 3.59, "stock": 7, "brand": "Bath Trends", "sku": "FUR-BAT-WOO-015"},
+    {"id": 16, "title": "Apple", "description": "Fresh crisp apples.", "category": " groceries ", "price": 1.99, "discountPercentage": 12.62, "rating": 4.19, "stock": 8, "sku": "GRO-BRD-APP-016"},
+    {"id": 17, "title": "Beef Steak", "description": "High-quality beef steak.", "category": "groceries", "price": 12.99, "discountPercentage": 9.61, "rating": 4.47, "stock": 86, "sku": "GRO-BRD-BEE-017"},
+    {"id": 18, "title": "Cat Food", "description": "Nutritious dry cat food.", "category": "groceries", "price": 8.99, "discountPercentage": 9.58, "rating": 3.13, "stock": 46, "sku": "GRO-BRD-CAT-018"},
+    {"id": 19, "title": "Chicken Meat", "description": "Fresh chicken breast.", "category": "groceries", "price": 9.99, "discountPercentage": 13.70, "rating": 3.19, "stock": 97, "sku": "GRO-BRD-CHI-019"},
+    {"id": 20, "title": "Cooking Oil", "description": "Versatile vegetable cooking oil.", "category": "groceries", "price": 4.99, "discountPercentage": 9.33, "rating": 4.80, "stock": 10, "sku": "GRO-BRD-COO-020"}
+  ]
+}
