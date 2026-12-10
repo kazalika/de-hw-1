@@ -11,7 +11,7 @@
 DELETE 2
 DELETE 2
 
-=== FINAL STATE (after batch_2026_01, batch_2026_02, repeat batch_2026_02) ===
+=== FINAL STATE: STG / ODS / META ===
    batch_id    | rows 
 ---------------+------
  batch_2026_01 |   20
@@ -23,15 +23,6 @@ DELETE 2
        25 |                 25
 (1 row)
 
- product_id |             title             | category  | price | stock |     brand      | last_batch_id 
-------------+-------------------------------+-----------+-------+-------+----------------+---------------
-          1 | Essence Mascara Lash Princess | beauty    | 11.49 |    99 | Essence        | batch_2026_02
-          2 | Eyeshadow Palette with Mirror | beauty    | 19.99 |    20 | Glamour Beauty | batch_2026_02
-          3 | Powder Canister               | beauty    | 14.99 |    89 | Velvet Touch   | batch_2026_01
-         16 | Apple                         | groceries |  1.99 |     8 | Unknown        | batch_2026_01
-         21 | Cucumber                      | groceries |  1.49 |    84 | Unknown        | batch_2026_02
-(5 rows)
-
  run_id |   batch_id    | source_mode | stg_rows | ods_inserted | ods_updated | ods_skipped 
 --------+---------------+-------------+----------+--------------+-------------+-------------
       1 | batch_2026_01 | sample      |       20 |           20 |           0 |           0
@@ -39,6 +30,33 @@ DELETE 2
       3 | batch_2026_02 | sample      |       10 |            0 |           0 |          10
       4 | batch_bad     | sample      |        2 |            2 |           0 |           0
 (4 rows)
+
+
+=== FINAL STATE: DDS SCD2 HISTORY ===
+ total_versions | current_versions 
+----------------+------------------
+             27 |               25
+(1 row)
+
+ product_id | price | stock | last_batch_id |         valid_from         |          valid_to          | is_current 
+------------+-------+-------+---------------+----------------------------+----------------------------+------------
+          1 |  9.99 |    99 | batch_2026_01 | 2026-12-10 14:17:12.904549 | 2026-12-10 14:17:44.588988 | f
+          1 | 11.49 |    99 | batch_2026_02 | 2026-12-10 14:17:44.588988 |                            | t
+          2 | 19.99 |    34 | batch_2026_01 | 2026-12-10 14:17:12.904549 | 2026-12-10 14:17:44.588988 | f
+          2 | 19.99 |    20 | batch_2026_02 | 2026-12-10 14:17:44.588988 |                            | t
+          3 | 14.99 |    89 | batch_2026_01 | 2026-12-10 14:17:12.904549 |                            | t
+         21 |  1.49 |    84 | batch_2026_02 | 2026-12-10 14:17:44.588988 |                            | t
+(6 rows)
+
+ multi_current_products 
+------------------------
+                      0
+(1 row)
+
+ overlapping_intervals 
+-----------------------
+                     0
+(1 row)
 
 
 === DQ CHECK CLEAN ===

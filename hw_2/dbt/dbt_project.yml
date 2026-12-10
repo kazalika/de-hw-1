@@ -1,0 +1,16 @@
+name: hw2_products
+version: "1.0.0"
+config-version: 2
+
+profile: hw2_products
+
+model-paths: ["models"]
+snapshot-paths: ["snapshots"]
+macro-paths: ["macros"]
+target-path: "/var/dbt/target"
+log-path: "/var/dbt/logs"
+
+models:
+  hw2_products:
+    dds:
+      +schema: dds

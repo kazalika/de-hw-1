@@ -1,7 +1,8 @@
 name: hw2_airflow
 
 x-airflow: &airflow
-  image: apache/airflow:2.11.0-python3.11
+  build: .
+  image: hw2-airflow-dbt:2.11.0
   user: "${AIRFLOW_UID:-50000}:0"
   environment: &airflow-env
     AIRFLOW__CORE__EXECUTOR: LocalExecutor
@@ -24,6 +25,7 @@ x-airflow: &airflow
     - ./src:/opt/airflow/src:ro
     - ./sql:/opt/airflow/sql:ro
     - ./sample_data:/opt/airflow/sample_data:ro
+    - ./dbt:/opt/airflow/dbt:ro
     - airflow_logs:/opt/airflow/logs
 
 x-ready: &ready
