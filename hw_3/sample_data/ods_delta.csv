@@ -1,0 +1,4 @@
+product_id,title,description,category,price,discount_percentage,rating,stock,brand,sku,last_batch_id
+1,Essence Mascara Lash Princess,Volumizing and lengthening mascara.,beauty,12.99,10.48,2.56,99,Essence,BEA-ESS-ESS-001,batch_2026_03
+6,Calvin Klein CK One,Classic unisex fragrance.,fragrances,49.99,1.89,4.37,40,Calvin Klein,FRA-CAL-CAL-006,batch_2026_03
+26,Matte Lip Gloss,Long-lasting matte lip gloss.,beauty,15.50,5.00,4.50,12,Essence,BEA-ESS-LIP-026,batch_2026_03

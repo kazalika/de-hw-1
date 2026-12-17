@@ -1,0 +1,69 @@
+=== RUN 1: marts-init LOG ===
+marts-init-1  | Marts built: dm.products_detail, dm.category_summary
+marts-init-1  | [PASS] detail_unique_pk: failed_rows=0
+marts-init-1  | [PASS] category_unique_pk: failed_rows=0
+marts-init-1  | [PASS] detail_not_null_and_valid: failed_rows=0
+marts-init-1  | [PASS] reconcile_summary_vs_detail: failed_rows=0
+marts-init-1  | [PASS] reconcile_detail_vs_ods: failed_rows=0
+marts-init-1  | All mart checks passed.
+
+=== AFTER RUN 1: dm.category_summary ===
+  category  | products_count | brands_count | total_stock | low_stock_products | inventory_value | discounted_inventory_value | weighted_avg_price | avg_rating | avg_discount_pct 
+------------+----------------+--------------+-------------+--------------------+-----------------+----------------------------+--------------------+------------+------------------
+ furniture  |              5 |            4 |         245 |                  1 |       354997.55 |                  314649.13 |            1448.97 |       4.01 |            10.57
+ fragrances |              5 |            5 |         280 |                  1 |        25367.20 |                   21747.63 |              90.60 |       3.83 |             9.63
+ groceries  |             10 |            1 |         518 |                  3 |         4649.72 |                    4233.25 |               8.98 |       3.80 |             8.07
+ beauty     |              5 |            5 |         378 |                  0 |         4763.72 |                    4215.25 |              12.60 |       3.75 |            12.42
+(4 rows)
+
+
+=== AFTER RUN 1: dm.products_detail (top 5 by discounted_inventory_value) ===
+ rows | unique_ids | total_stock | total_inv_value | total_disc_value 
+------+------------+-------------+-----------------+------------------
+   25 |         25 |        1421 |       389778.19 |        344845.26
+(1 row)
+
+ product_id |                   title                   |  category  |  price  | discounted_price | stock | stock_status | discounted_inventory_value | rating 
+------------+-------------------------------------------+------------+---------+------------------+-------+--------------+----------------------------+--------
+         11 | Annibale Colombo Bed                      | furniture  | 1899.99 |          1737.16 |    88 | high         |                  152870.08 |   4.77
+         12 | Annibale Colombo Sofa                     | furniture  | 2499.99 |          2139.99 |    60 | high         |                  128399.40 |   3.92
+         13 | Bedside Table African Cherry              | furniture  |  299.99 |           242.72 |    64 | high         |                   15534.08 |   2.87
+         14 | Knoll Saarinen Executive Conference Chair | furniture  |  499.99 |           489.94 |    26 | medium       |                   12738.44 |   4.88
+          8 | Dior J'adore                              | fragrances |   89.99 |            76.74 |    98 | high         |                    7520.52 |   3.80
+(5 rows)
+
+
+=== RUN 2 (REPEAT ON SAME INPUT) ===
+Marts built: dm.products_detail, dm.category_summary
+[PASS] detail_unique_pk: failed_rows=0
+[PASS] category_unique_pk: failed_rows=0
+[PASS] detail_not_null_and_valid: failed_rows=0
+[PASS] reconcile_summary_vs_detail: failed_rows=0
+[PASS] reconcile_detail_vs_ods: failed_rows=0
+All mart checks passed.
+
+=== AFTER RUN 2 (REPEAT): ROW COUNTS AND TOTALS ===
+ detail_rows | unique_ids | total_stock | total_disc_value 
+-------------+------------+-------------+------------------
+          25 |         25 |        1421 |        344845.26
+(1 row)
+
+ summary_rows | sum_products | sum_stock | sum_disc_value 
+--------------+--------------+-----------+----------------
+            4 |           25 |      1421 |      344845.26
+(1 row)
+
+
+=== BI RECONCILIATION: ALL CATEGORIES ===
+ products | total_stock | disc_inv_value_usd | weighted_avg_price_usd | avg_rating | low_stock_cnt 
+----------+-------------+--------------------+------------------------+------------+---------------
+       25 |        1421 |          344845.26 |                 274.30 |       3.83 |             5
+(1 row)
+
+
+=== BI RECONCILIATION: FILTERED (category IN ('beauty', 'fragrances')) ===
+ products | total_stock | disc_inv_value_usd | weighted_avg_price_usd | avg_rating | low_stock_cnt 
+----------+-------------+--------------------+------------------------+------------+---------------
+       10 |         658 |           25962.88 |                  45.79 |       3.79 |             1
+(1 row)
+

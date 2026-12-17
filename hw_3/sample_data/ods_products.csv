@@ -1,0 +1,26 @@
+product_id,title,description,category,price,discount_percentage,rating,stock,brand,sku,last_batch_id
+1,Essence Mascara Lash Princess,Volumizing and lengthening mascara.,beauty,11.49,10.48,2.56,99,Essence,BEA-ESS-ESS-001,batch_2026_02
+2,Eyeshadow Palette with Mirror,Versatile range of eyeshadow shades.,beauty,19.99,18.19,2.86,20,Glamour Beauty,BEA-GLA-EYE-002,batch_2026_02
+3,Powder Canister,Finely milled setting powder.,beauty,14.99,9.84,4.64,89,Velvet Touch,BEA-VEL-POW-003,batch_2026_01
+4,Red Lipstick,Classic creamy red lipstick.,beauty,12.99,12.16,4.36,91,Chic Cosmetics,BEA-CHI-LIP-004,batch_2026_01
+5,Red Nail Polish,Glossy quick-drying red nail polish.,beauty,8.99,11.44,4.32,79,Nail Couture,BEA-NAI-NAI-005,batch_2026_01
+6,Calvin Klein CK One,Classic unisex fragrance.,fragrances,49.99,1.89,4.37,29,Calvin Klein,FRA-CAL-CAL-006,batch_2026_01
+7,Chanel Coco Noir Eau De,Elegant evening fragrance.,fragrances,129.99,16.51,4.26,58,Chanel,FRA-CHA-CHA-007,batch_2026_01
+8,Dior J'adore,Luxurious floral fragrance.,fragrances,89.99,14.72,3.80,98,Dior,FRA-DIO-DIO-008,batch_2026_01
+9,Dolce Shine Eau de,Fruity floral everyday scent.,fragrances,69.99,0.62,3.96,4,Dolce & Gabbana,FRA-DOL-DOL-009,batch_2026_01
+10,Gucci Bloom Eau de,White floral fragrance.,fragrances,79.99,14.39,2.74,91,Gucci,FRA-GUC-GUC-010,batch_2026_01
+11,Annibale Colombo Bed,Handcrafted wooden bed frame.,furniture,1899.99,8.57,4.77,88,Annibale Colombo,FUR-ANN-ANN-011,batch_2026_01
+12,Annibale Colombo Sofa,Sophisticated seating sofa.,furniture,2499.99,14.40,3.92,60,Annibale Colombo,FUR-ANN-ANN-012,batch_2026_01
+13,Bedside Table African Cherry,Compact wooden bedside table.,furniture,299.99,19.09,2.87,64,Furniture Co.,FUR-FUR-BED-013,batch_2026_01
+14,Knoll Saarinen Executive Conference Chair,Modern ergonomic office chair.,furniture,499.99,2.01,4.88,26,Knoll,FUR-KNO-KNO-014,batch_2026_01
+15,Wooden Bathroom Sink With Mirror,Wooden sink vanity unit with mirror.,furniture,799.99,8.80,3.59,7,Bath Trends,FUR-BAT-WOO-015,batch_2026_01
+16,Apple,Fresh crisp apples.,groceries,1.99,12.62,4.19,8,Unknown,GRO-BRD-APP-016,batch_2026_01
+17,Beef Steak,High-quality beef steak.,groceries,12.99,9.61,4.47,86,Unknown,GRO-BRD-BEE-017,batch_2026_01
+18,Cat Food,Nutritious dry cat food.,groceries,8.99,9.58,3.13,46,Unknown,GRO-BRD-CAT-018,batch_2026_01
+19,Chicken Meat,Fresh chicken breast.,groceries,9.99,13.70,3.19,97,Unknown,GRO-BRD-CHI-019,batch_2026_01
+20,Cooking Oil,Versatile vegetable cooking oil.,groceries,4.99,9.33,4.80,10,Unknown,GRO-BRD-COO-020,batch_2026_01
+21,Cucumber,Fresh green cucumbers.,groceries,1.49,0.16,4.07,84,Unknown,GRO-BRD-CUC-021,batch_2026_02
+22,Dog Food,Balanced dry dog food.,groceries,10.99,10.27,4.55,71,Unknown,GRO-BRD-DOG-022,batch_2026_02
+23,Eggs,Farm fresh eggs.,groceries,2.99,11.05,2.53,9,Unknown,GRO-BRD-EGG-023,batch_2026_02
+24,Fish Steak,Fresh fish fillet steak.,groceries,14.99,4.23,3.78,74,Unknown,GRO-BRD-FIS-024,batch_2026_02
+25,Green Bell Pepper,Crisp green bell pepper.,groceries,1.29,0.16,3.25,33,Unknown,GRO-BRD-GRE-025,batch_2026_02

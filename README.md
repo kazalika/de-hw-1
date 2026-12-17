@@ -1,6 +1,6 @@
 # ДЗ-1. Загрузка товаров DummyJSON в Postgres
 
-> ДЗ-2 находится в папке [hw_2](hw_2/README.md).
+> ДЗ-2 находится в папке [hw_2](hw_2/README.md), ДЗ-3 — в папке [hw_3](hw_3/README.md).
 
 Каталог товаров из REST API один раз загружается в Postgres.
 

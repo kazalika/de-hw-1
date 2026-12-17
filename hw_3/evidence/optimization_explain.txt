@@ -1,0 +1,39 @@
+DROP TABLE
+SELECT 52000
+ANALYZE
+=== BEFORE INDEX (Seq Scan + Sort) ===
+                                                             QUERY PLAN                                                              
+-------------------------------------------------------------------------------------------------------------------------------------
+ Limit  (cost=1567.91..1567.94 rows=10 width=38) (actual time=3.637..3.639 rows=10 loops=1)
+   Buffers: shared hit=737
+   ->  Sort  (cost=1567.91..1573.80 rows=2356 width=38) (actual time=3.635..3.636 rows=10 loops=1)
+         Sort Key: discounted_inventory_value DESC
+         Sort Method: top-N heapsort  Memory: 26kB
+         Buffers: shared hit=737
+         ->  Seq Scan on products_detail_bench  (cost=0.00..1517.00 rows=2356 width=38) (actual time=0.009..3.333 rows=2000 loops=1)
+               Filter: ((category = 'fragrances'::text) AND (stock_status = 'low'::text))
+               Rows Removed by Filter: 50000
+               Buffers: shared hit=737
+ Planning:
+   Buffers: shared hit=35
+ Planning Time: 0.133 ms
+ Execution Time: 3.680 ms
+(14 rows)
+
+CREATE INDEX
+ANALYZE
+=== AFTER COMPOSITE INDEX (Index Scan, no Sort) ===
+                                                                          QUERY PLAN                                                                          
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit  (cost=0.41..12.99 rows=10 width=38) (actual time=0.034..0.045 rows=10 loops=1)
+   Buffers: shared hit=10 read=3
+   ->  Index Scan using idx_bench_cat_status_val on products_detail_bench  (cost=0.41..2916.31 rows=2319 width=38) (actual time=0.033..0.042 rows=10 loops=1)
+         Index Cond: ((category = 'fragrances'::text) AND (stock_status = 'low'::text))
+         Buffers: shared hit=10 read=3
+ Planning:
+   Buffers: shared hit=25 read=1
+ Planning Time: 0.142 ms
+ Execution Time: 0.055 ms
+(9 rows)
+
+DROP TABLE

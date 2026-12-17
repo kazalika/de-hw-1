@@ -1,0 +1,47 @@
+=== BEFORE INCREMENTAL DELTA ===
+  category  | products_count | total_stock | low_stock_products | discounted_inventory_value |        refreshed_at        
+------------+----------------+-------------+--------------------+----------------------------+----------------------------
+ beauty     |              5 |         378 |                  0 |                    4215.25 | 2026-12-17 15:45:11.566704
+ fragrances |              5 |         280 |                  1 |                   21747.63 | 2026-12-17 15:45:11.566704
+ furniture  |              5 |         245 |                  1 |                  314649.13 | 2026-12-17 15:45:11.566704
+ groceries  |             10 |         518 |                  3 |                    4233.25 | 2026-12-17 15:45:11.566704
+(4 rows)
+
+
+=== APPLY INCREMENTAL DELTA (batch_2026_03) ===
+Incremental update (batch_2026_03): delta_rows=3, detail_inserted=1, detail_updated=2, affected_categories=['beauty', 'fragrances']
+[PASS] detail_unique_pk: failed_rows=0
+[PASS] category_unique_pk: failed_rows=0
+[PASS] detail_not_null_and_valid: failed_rows=0
+[PASS] reconcile_summary_vs_detail: failed_rows=0
+[PASS] reconcile_detail_vs_ods: failed_rows=0
+
+=== AFTER INCREMENTAL DELTA (only beauty & fragrances refreshed_at changed) ===
+  category  | products_count | total_stock | low_stock_products | discounted_inventory_value |        refreshed_at        
+------------+----------------+-------------+--------------------+----------------------------+----------------------------
+ beauty     |              6 |         390 |                  1 |                    4524.67 | 2026-12-17 15:45:13.272645
+ fragrances |              5 |         291 |                  1 |                   22287.18 | 2026-12-17 15:45:13.272645
+ furniture  |              5 |         245 |                  1 |                  314649.13 | 2026-12-17 15:45:11.566704
+ groceries  |             10 |         518 |                  3 |                    4233.25 | 2026-12-17 15:45:11.566704
+(4 rows)
+
+ detail_rows | unique_ids | total_stock | total_disc_value 
+-------------+------------+-------------+------------------
+          26 |         26 |        1444 |        345694.23
+(1 row)
+
+
+=== REPEAT INCREMENTAL DELTA (batch_2026_03) ===
+Incremental update (batch_2026_03): delta_rows=3, detail_inserted=0, detail_updated=0, affected_categories=[]
+[PASS] detail_unique_pk: failed_rows=0
+[PASS] category_unique_pk: failed_rows=0
+[PASS] detail_not_null_and_valid: failed_rows=0
+[PASS] reconcile_summary_vs_detail: failed_rows=0
+[PASS] reconcile_detail_vs_ods: failed_rows=0
+
+=== AFTER REPEAT DELTA (no extra rows, identical totals) ===
+ detail_rows | unique_ids | total_stock | total_disc_value 
+-------------+------------+-------------+------------------
+          26 |         26 |        1444 |        345694.23
+(1 row)
+
